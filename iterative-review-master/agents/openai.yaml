@@ -1,0 +1,4 @@
+interface:
+  display_name: "Iterative Review Master"
+  short_description: "多輪嚴格審查各類文件，反覆修正邏輯漏洞與高風險缺陷"
+  default_prompt: "Use $iterative-review-master to strictly review and improve this document until no critical or high-risk defects remain."
